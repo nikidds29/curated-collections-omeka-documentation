@@ -53,8 +53,8 @@ index.md                                     Home page
 _config.yml                                  Site settings (theme, title, baseurl)
 docs/
   1-00-before-you-start.md                   Section 1 landing page
-  1-01-introducing-curated-collections.md
-  1-02-from-dataset-to-digital-collection.md
+  1-01-terms-of-use.md
+  1-02-introducing-curated-collections.md
   1-03-research-data-management.md
   1-04-rdm-plan-template.md                  Word version in downloads/
   2-00-using-omeka-s.md                      Section 2 landing page

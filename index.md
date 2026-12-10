@@ -22,8 +22,8 @@ What Curated Collections is, and the research data management to complete before
 
 | Page | What it covers |
 | --- | --- |
-| [Introducing Curated Collections](docs/1-01-introducing-curated-collections.md) | What Curated Collections is, why it exists, who is behind it, and a glossary of terms |
-| [From dataset to digital collection](docs/1-02-from-dataset-to-digital-collection.md) | The stages from research dataset to published collection, who does what, and why research data management comes first |
+| [Terms of use](docs/1-01-terms-of-use.md) | The agreement you must accept before using Curated Collections |
+| [Introducing Curated Collections](docs/1-02-introducing-curated-collections.md) | What Curated Collections is, why it exists, who is behind it, and a glossary of terms |
 | [Research data management](docs/1-03-research-data-management.md) | What RDM is, why it matters, the ARDC framework and HASS and Indigenous RDC overview, and a checklist to complete before installing Omeka-S |
 | [Research data management template](docs/1-04-rdm-plan-template.md) | The Curated Collections data management plan template, also available as a Word download |
 
