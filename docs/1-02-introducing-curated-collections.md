@@ -54,7 +54,6 @@ Curated Collections for Enduring HASS and Indigenous Data is led by the **Sydney
 | **FAIR principles** | Principles for making data Findable, Accessible, Interoperable and Reusable. See [Making your data FAIR](3-01-making-your-data-fair.md). |
 | **HASS** | Humanities, arts and social sciences. |
 | **HASS and Indigenous Research Data Commons** | An ARDC program that builds national research data infrastructure for HASS and Indigenous research. Curated Collections is one of its projects. |
-| **Heurist** | A database and publishing platform used by many older HASS collections. The first collections migrated to Curated Collections came from Heurist. |
 | **Legacy platform** | Software that has reached the end of its life and is no longer reliably supported or secure. |
 | **NCRIS** | National Collaborative Research Infrastructure Strategy. The Australian Government program that funds the ARDC. |
 | **Nectar Research Cloud** | The ARDC's cloud computing service for Australian researchers. All Curated Collections sites are hosted on it. |
@@ -62,6 +61,4 @@ Curated Collections for Enduring HASS and Indigenous Data is led by the **Sydney
 | **PARADISEC** | Pacific and Regional Archive for Digital Sources in Endangered Cultures. An archive of recordings and documents of endangered languages and cultures. One of the long-term archives where finished collections may be preserved. |
 | **Research data management (RDM)** | Everything you do to look after research data across a project. See [Research data management](1-03-research-data-management.md). |
 | **RO-Crate** | Research Object Crate. A standard way of packaging data, files and metadata so a collection can be preserved independently of its website. See [RO-Crate and digital preservation](3-07-ro-crate-digital-preservation.md). |
-| **Seed content** | The first collections migrated to Curated Collections, used to test and demonstrate the platform. |
-| **Sydney Informatics Hub (SIH)** | The University of Sydney's research technology and data science group. It leads Curated Collections and maintains the hosted sites. |
-| **Systemik Solutions** | A software development company and a partner in Curated Collections. |
+
